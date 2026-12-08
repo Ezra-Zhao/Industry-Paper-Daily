@@ -25,6 +25,7 @@ One industry paper a day, explained in plain language — for people who want to
 | 2026-11-17 | Programmable design of functional proteins from natural language | Pinal 用自然语言描述直接生成候选蛋白序列与结构：四类蛋白湿实验都测到预期功能，H 蛋白未优化即把二氧化碳固定通路产量提到天然版 1.7 倍，但命中率仍靠筛。 |
 | 2026-11-24 | Assessing the carbon emissions and energy consumption of US hyperscale data centres | 403 座美国超大数据中心逐座建账：一年用电 68–99 TWh（中央约 82 TWh、约占全美 1.8%）、排放 21–31 百万吨；按正式版归因口径，其电量加权碳强度 314 gCO₂/kWh 略低于全国平均 348，问题在总量增速不在单度电更脏。 |
 | 2026-12-01 | Data centres asymmetrically exacerbate energy burdens through wholesale price increases and regressive grid cost shifting | 数据中心扩张的账不只记在自己电费单上：最受影响枢纽批发价累计涨超 10%，2025 年相关输电成本约 82.5 亿美元它只付约 38%、居民分摊中位数 47%，农村与最低收入家庭负担涨得最狠。 |
+| 2026-12-08 | Trading Delay for Discounts: Joint Contract and Energy Management for AI Data Centers | 让用户按等待上限分档自选折扣合同，再把能等的活排到电便宜、峰不紧的时段：仿真里小时利润比一刀切「等 24 小时换 5 折」高 4.49%–28.63%；但只是预印本仿真、没有真实数据中心实测。 |
 | 2026-11-17 | Programmable design of functional proteins from natural language | Pinal 用一句自然语言功能描述直接生成候选蛋白：四类任务都测到预期功能，设计的 H 蛋白未做迭代优化就把二氧化碳固定通路产物提到天然版 1.7 倍；但荧光一路 29 测 1 中，它仍是命中靠筛的候选生成器。 |
 
 ## 声明
